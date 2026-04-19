@@ -1,0 +1,15 @@
+{
+  "name": "procesador-pagos",
+  "version": "1.0.0",
+  "description": "Procesador de pagos desde CSV a MySQL",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.3",
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.9.7",
+    "nodemailer": "^6.9.13"
+  }
+}
